@@ -1,0 +1,63 @@
+@import "./variables";
+
+/* ================= PRODUCTS GRID ================= */
+.grid-products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+  margin-top: 20px;
+}
+
+/* ================= PRODUCT CARD ================= */
+.card {
+  background: $white;
+  border-radius: $radius;
+  box-shadow: $shadow;
+  padding: 18px;
+  transition: 0.3s ease;
+  margin-bottom: 20px;
+
+  &:hover {
+    transform: translateY(-4px);
+  }
+
+  h3 {
+    margin: 10px 0;
+  }
+
+  p {
+    margin: 6px 0;
+  }
+}
+
+/* ✅ ONLY PRODUCT CARD IMAGE */
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: contain; /* changed from cover */
+  border-radius: 12px;
+  margin-bottom: 12px;
+  background: #fff;
+}
+
+/* ================= SMALL IMAGES FOR CART / ORDERS ================= */
+.product-small-img {
+  width: 120px !important;
+  height: 120px !important;
+  object-fit: contain;
+  border-radius: 12px;
+  background: #fff;
+  padding: 8px;
+  display: block;
+  margin-bottom: 10px;
+}
+
+/* ================= PRODUCT DETAIL PAGE ================= */
+.product-detail-img {
+  width: 300px;
+  height: 300px;
+  object-fit: contain;
+  border-radius: 16px;
+  background: #fff;
+  padding: 10px;
+}

@@ -1,0 +1,18 @@
+@import "./variables";
+@import "./navbar";
+@import "./cards";
+@import "./forms";
+@import "./orders";
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: $bg;
+  color: $text;
+}
+
+.page-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
